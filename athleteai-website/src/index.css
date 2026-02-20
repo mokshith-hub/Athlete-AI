@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-dark-primary text-white antialiased;
+    font-family: "Space Grotesk", "Inter", system-ui, sans-serif;
+  }
+}
